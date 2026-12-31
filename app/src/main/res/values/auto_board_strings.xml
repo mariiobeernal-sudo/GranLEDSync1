@@ -1,0 +1,3 @@
+<resources>
+    <string name="auto_board_description">GranLED Sync reconoce GranDarts y GranBoard cuando están activos. Solo analiza la ventana del juego tras tu autorización, sin guardar ni enviar imágenes. Puedes pausarlo desde la aplicación o desactivar este permiso en Ajustes.</string>
+</resources>
